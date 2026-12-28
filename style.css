@@ -28,9 +28,9 @@ h2:has(+ .intro){margin-bottom:8px}
 .lead{margin-bottom:32px;font-size:19px;color:#3F3F46}
 .closing{margin-bottom:28px;color:#3F3F46}
 
-/* Install command; the prompt is generated so it is not copied with the command */
+/* Install commands; the prompts are generated so they are not copied with the commands */
 .install{margin:0;padding:16px 20px;border-radius:12px;background:#F4F4F5;border:1px solid #E4E4E7;overflow-x:auto;font-family:'Geist Mono',ui-monospace,monospace;font-size:15px;line-height:1.5}
-.install::before{content:"$ ";color:#71717A}
+.install span::before{content:"$ ";color:#71717A}
 
 /* Titled points and numbered steps */
 .points,.steps{margin:0 0 32px;padding:0;list-style:none;display:flex;flex-direction:column;gap:24px}
